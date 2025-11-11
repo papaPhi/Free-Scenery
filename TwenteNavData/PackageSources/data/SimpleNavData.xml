@@ -1,0 +1,661 @@
+<?xml version='1.0' encoding='ASCII'?>
+<FSData version="9.0">
+  <!-- <DeleteNavigation deleteAllWaypoints="TRUE" deleteAllVORs="TRUE" deleteAllNDBs="TRUE" deleteAllTerminalWaypoints="TRUE" deleteAllTerminalNDBs="TRUE" deleteAllILSs="TRUE" deleteAllApproaches="TRUE" deleteAllDepartures="TRUE" deleteAllArrivals="TRUE" deleteAllFrequencies="TRUE"/> -->
+  <!-- <Airport lat="44.69814020038116" lon="-0.5969512412378518" alt="186.75000597599998F" ident="LFCS" onlyAddIfReplace="TRUE">
+    <Com frequency="131.55" type="APPROACH" name="APPROACH NAME"/>
+    <Com frequency="121.25" type="APPROACH" name="APPROACH NAME"/>
+    <Com frequency="126.95" type="ATIS" name="ATIS NAME"/>
+    <Com frequency="122.45" type="CLEARANCE" name="CLEARANCE NAME"/>
+    <Com frequency="122.7" type="DEPARTURE" name="DEPARTURE NAME"/>
+    <Com frequency="126.0" type="DEPARTURE" name="DEPARTURE NAME"/>
+    <Com frequency="118.3" type="GROUND" name="GROUND NAME"/>
+    <Com frequency="124.2" type="TOWER" name="TOWER NAME"/>
+    <Com frequency="121.9" type="UNICOM" name="UNICOM NAME"/>
+    <Ils lat="44.70255557798028" lon="-0.594172903335208" alt="186.75000597599998F" heading="94.2565568340202" frequency="114.6" magvar="0.0" ident="IL00" width="5.0" name="ILS NAME"/>
+    <Ils lat="44.695839356262276" lon="-0.6000814279634266" alt="186.75000597599998F" heading="274.25655683402016" frequency="117.3" magvar="0.0" ident="IL01" width="5.01" name="ILS NAME"/>
+    <Waypoint lon="-0.49891924948151006" lat="44.809979229643275" magvar="0.0" waypointType="NAMED" waypointRegion="LF" waypointIdent="TWT00"/>
+    <Waypoint lon="-0.7661303777086882" lat="44.44899590923135" magvar="0.0" waypointType="UNNAMED" waypointRegion="LF" waypointIdent="TWT01"/>
+    <Waypoint lon="-0.6773261128397393" lat="44.60803517623424" magvar="0.0" waypointType="NAMED" waypointRegion="LF" waypointIdent="TWT02"/>
+    <Waypoint lon="-0.43381121838851233" lat="44.937003948353386" magvar="0.0" waypointType="NAMED" waypointRegion="LF" waypointIdent="TWT03"/>
+    <Waypoint lon="-0.526840781322288" lat="44.77860503896772" magvar="0.0" waypointType="NAMED" waypointRegion="LF" waypointIdent="TWT04"/>
+    <Departure name="DEPRT0">
+      <RunwayTransitions>
+        <RunwayTransitionLegs number="03" designator="NONE">
+          <Leg type="VA" magneticCourse="92.0" altitudeDescriptor="+" altitude1="415.0F"/>
+          <Leg type="VI" magneticCourse="93.0"/>
+          <Leg type="CF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT08" flyOver="FALSE" recommendedType="VOR" recommendedRegion="LF" recommendedIdent="VOR05" theta="98.80000000000001" rho="1.0N" magneticCourse="308.2435906365321" distance="7.0N"/>
+        </RunwayTransitionLegs>
+      </RunwayTransitions>
+      <CommonRouteLegs/>
+      <EnrouteTransitions>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT08"/>
+          <Leg type="TF" fixType="VOR" fixRegion="LF" fixIdent="VOR02" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT08"/>
+          <Leg type="TF" fixType="VOR" fixRegion="LF" fixIdent="VOR03" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+      </EnrouteTransitions>
+    </Departure>
+    <Departure name="DEPRT1">
+      <RunwayTransitions>
+        <RunwayTransitionLegs number="21" designator="NONE">
+          <Leg type="VA" magneticCourse="275.0" altitudeDescriptor="+" altitude1="520.0F"/>
+          <Leg type="DF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT70" flyOver="FALSE" turnDirection="R"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT24" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="6000.0F"/>
+        </RunwayTransitionLegs>
+      </RunwayTransitions>
+      <CommonRouteLegs>
+        <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT24" altitudeDescriptor="+" altitude1="6000.0F"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT54" flyOver="FALSE" magneticCourse="0.0"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT18" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="-" altitude1="12000.0F"/>
+      </CommonRouteLegs>
+      <EnrouteTransitions>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT18" altitudeDescriptor="-" altitude1="12000.0F"/>
+          <Leg type="TF" fixType="VOR" fixRegion="LF" fixIdent="VOR04" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT18" altitudeDescriptor="-" altitude1="12000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT44" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="VOR" fixRegion="LF" fixIdent="VOR0A" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+      </EnrouteTransitions>
+    </Departure>
+    <Departure name="DEPRT2">
+      <RunwayTransitions>
+        <RunwayTransitionLegs number="03" designator="NONE">
+          <Leg type="VA" magneticCourse="95.0" altitudeDescriptor="+" altitude1="4000.0F"/>
+          <Leg type="DF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT05" flyOver="FALSE" turnDirection="L"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1B" flyOver="FALSE" turnDirection="R" magneticCourse="0.0"/>
+        </RunwayTransitionLegs>
+        <RunwayTransitionLegs number="21" designator="NONE">
+          <Leg type="VA" magneticCourse="275.0" altitudeDescriptor="+" altitude1="520.0F"/>
+          <Leg type="DF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT3A" flyOver="FALSE" turnDirection="R"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1B" flyOver="FALSE" magneticCourse="0.0"/>
+        </RunwayTransitionLegs>
+      </RunwayTransitions>
+      <CommonRouteLegs/>
+      <EnrouteTransitions>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1B"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT21" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="15000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT49" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT66" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT20" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT2E" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1B"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT21" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="15000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT49" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="VOR" fixRegion="LF" fixIdent="VOR0A" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+      </EnrouteTransitions>
+    </Departure>
+    <Departure name="DEPRT3">
+      <RunwayTransitions>
+        <RunwayTransitionLegs number="03" designator="NONE">
+          <Leg type="VA" magneticCourse="95.0" altitudeDescriptor="+" altitude1="4000.0F"/>
+          <Leg type="VI" turnDirection="L" magneticCourse="278.0"/>
+          <Leg type="CF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT07" flyOver="FALSE" recommendedType="VOR" recommendedRegion="LF" recommendedIdent="VOR05" theta="317.5" rho="1.0N" magneticCourse="166.24359063653208" distance="12.0N"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT45" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="8000.0F"/>
+        </RunwayTransitionLegs>
+        <RunwayTransitionLegs number="21" designator="NONE">
+          <Leg type="CA" magneticCourse="275.0" altitudeDescriptor="+" altitude1="417.0F"/>
+          <Leg type="VI" magneticCourse="293.0"/>
+          <Leg type="CF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT14" flyOver="FALSE" recommendedType="VOR" recommendedRegion="LF" recommendedIdent="VOR07" theta="157.9" rho="1.0N" magneticCourse="187.24359063653208" distance="4.0N" altitudeDescriptor="-" altitude1="4000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT07" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT45" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="8000.0F"/>
+        </RunwayTransitionLegs>
+      </RunwayTransitions>
+      <CommonRouteLegs>
+        <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT45" altitudeDescriptor="+" altitude1="8000.0F"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT40" flyOver="FALSE" magneticCourse="0.0"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1D" flyOver="FALSE" magneticCourse="0.0"/>
+      </CommonRouteLegs>
+      <EnrouteTransitions>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1D"/>
+          <Leg type="TF" fixType="VOR" fixRegion="LF" fixIdent="VOR0A" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1D"/>
+          <Leg type="TF" fixType="VOR" fixRegion="LF" fixIdent="VOR0B" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+      </EnrouteTransitions>
+    </Departure>
+    <Departure name="DEPRT4">
+      <RunwayTransitions>
+        <RunwayTransitionLegs number="03" designator="NONE">
+          <Leg type="VA" magneticCourse="95.0" altitudeDescriptor="+" altitude1="4000.0F"/>
+          <Leg type="DF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT05" flyOver="FALSE" turnDirection="L"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1B" flyOver="FALSE" turnDirection="R" magneticCourse="0.0"/>
+        </RunwayTransitionLegs>
+        <RunwayTransitionLegs number="21" designator="NONE">
+          <Leg type="VA" magneticCourse="275.0" altitudeDescriptor="+" altitude1="520.0F"/>
+          <Leg type="DF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT3A" flyOver="FALSE" turnDirection="R"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1B" flyOver="FALSE" magneticCourse="0.0"/>
+        </RunwayTransitionLegs>
+      </RunwayTransitions>
+      <CommonRouteLegs>
+        <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1B"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT21" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="15000.0F"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT49" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="-" altitude1="19000.0F"/>
+      </CommonRouteLegs>
+      <EnrouteTransitions>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT49" altitudeDescriptor="-" altitude1="19000.0F"/>
+          <Leg type="TF" fixType="VOR" fixRegion="LF" fixIdent="VOR0B" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT00" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT49" altitudeDescriptor="-" altitude1="19000.0F"/>
+          <Leg type="TF" fixType="VOR" fixRegion="LF" fixIdent="VOR0B" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT46" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+      </EnrouteTransitions>
+    </Departure>
+    <Departure name="DEPRT5">
+      <RunwayTransitions>
+        <RunwayTransitionLegs number="21" designator="NONE">
+          <Leg type="VA" magneticCourse="275.0" altitudeDescriptor="+" altitude1="520.0F"/>
+          <Leg type="DF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT70" flyOver="FALSE" turnDirection="R"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT36" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT24" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="8000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT54" flyOver="FALSE" magneticCourse="0.0"/>
+        </RunwayTransitionLegs>
+      </RunwayTransitions>
+      <CommonRouteLegs/>
+      <EnrouteTransitions>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT54"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT26" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT12" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT54"/>
+          <Leg type="TF" fixType="VOR" fixRegion="LF" fixIdent="VOR0B" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT00" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT54"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT26" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT12" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT59" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT3B" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="VOR" fixRegion="LF" fixIdent="VOR01" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT54"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT2E" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT54"/>
+          <Leg type="TF" fixType="VOR" fixRegion="LF" fixIdent="VOR0B" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT46" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT54"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT26" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT12" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT59" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6D" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT52" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+      </EnrouteTransitions>
+    </Departure>
+    <Departure name="DEPRT6">
+      <RunwayTransitions>
+        <RunwayTransitionLegs number="03" designator="NONE">
+          <Leg type="VA" magneticCourse="95.0" altitudeDescriptor="+" altitude1="520.0F"/>
+          <Leg type="DF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5D" flyOver="FALSE" altitudeDescriptor="+" altitude1="4900.0F"/>
+        </RunwayTransitionLegs>
+      </RunwayTransitions>
+      <CommonRouteLegs/>
+      <EnrouteTransitions>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5D" altitudeDescriptor="+" altitude1="4900.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT13" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="7200.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT35" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="15000.0F"/>
+          <Leg type="TF" fixType="VOR" fixRegion="LF" fixIdent="VOR02" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5D" altitudeDescriptor="+" altitude1="4900.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT3C" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="10000.0F"/>
+          <Leg type="TF" fixType="VOR" fixRegion="LF" fixIdent="VOR03" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4F" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4D" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+      </EnrouteTransitions>
+    </Departure>
+    <Departure name="DEPRT7">
+      <RunwayTransitions>
+        <RunwayTransitionLegs number="21" designator="NONE">
+          <Leg type="VA" magneticCourse="275.0" altitudeDescriptor="+" altitude1="520.0F"/>
+          <Leg type="DF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT32" flyOver="TRUE" altitudeDescriptor="-" altitude1="12000.0F"/>
+          <Leg type="DF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT01" flyOver="FALSE" turnDirection="L"/>
+        </RunwayTransitionLegs>
+      </RunwayTransitions>
+      <CommonRouteLegs/>
+      <EnrouteTransitions>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT01"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT10" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT01"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT34" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="14000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT22" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT06" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="VOR" fixRegion="LF" fixIdent="VOR02" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT01"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT34" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="14000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT22" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT56" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4F" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4D" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+      </EnrouteTransitions>
+    </Departure>
+    <Arrival name="ARRIV0">
+      <EnrouteTransitions>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="VOR" fixRegion="LF" fixIdent="VOR00"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5E" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4B" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5A" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT0C" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT04" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="VOR" fixRegion="LF" fixIdent="VOR02"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT39" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT57" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT04" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="VOR" fixRegion="LF" fixIdent="VOR09"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5E" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4B" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5A" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT0C" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT04" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="VOR" fixRegion="LF" fixIdent="VOR0C"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4B" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5A" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT0C" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT04" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+      </EnrouteTransitions>
+      <CommonRouteLegs/>
+      <RunwayTransitions>
+        <RunwayTransitionLegs number="03" designator="NONE">
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT04"/>
+          <Leg type="TF" fixType="VOR" fixRegion="LF" fixIdent="VOR08" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT2D" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5B" flyOver="FALSE" magneticCourse="0.0"/>
+        </RunwayTransitionLegs>
+        <RunwayTransitionLegs number="21" designator="NONE">
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT04"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT2C" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6E" flyOver="FALSE" magneticCourse="0.0"/>
+        </RunwayTransitionLegs>
+      </RunwayTransitions>
+    </Arrival>
+    <Arrival name="ARRIV1">
+      <EnrouteTransitions>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT2B"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT19" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT33" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1F" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT3D" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="19000.0F" altitude2="15000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT16" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="15000.0F" altitude2="12000.0F"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="VOR" fixRegion="LF" fixIdent="VOR04"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4C" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT62" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1F" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT3D" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="19000.0F" altitude2="15000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT16" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="15000.0F" altitude2="12000.0F"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="VOR" fixRegion="LF" fixIdent="VOR0B" altitudeDescriptor="B" altitude1="29000.0F" altitude2="25000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT60" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT3D" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="19000.0F" altitude2="15000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT16" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="15000.0F" altitude2="12000.0F"/>
+        </EnrouteTransitionLegs>
+      </EnrouteTransitions>
+      <CommonRouteLegs>
+        <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT16" altitudeDescriptor="B" altitude1="15000.0F" altitude2="12000.0F"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1E" flyOver="FALSE" magneticCourse="0.0"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT41" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="9000.0F"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT71" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="7000.0F"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT37" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="A" altitude1="6000.0F"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4E" flyOver="TRUE" magneticCourse="0.0" altitudeDescriptor="A" altitude1="6000.0F"/>
+        <Leg type="VM" fixType="AIRPORT" fixRegion="LF" fixIdent="LFCS" magneticCourse="21.121795318266024"/>
+      </CommonRouteLegs>
+      <RunwayTransitions/>
+    </Arrival>
+    <Arrival name="ARRIV2">
+      <EnrouteTransitions>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="VOR" fixRegion="LF" fixIdent="VOR04"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT53" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT2A" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="VOR" fixRegion="LF" fixIdent="VOR0B"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT2A" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+      </EnrouteTransitions>
+      <CommonRouteLegs>
+        <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT2A"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT0B" flyOver="FALSE" magneticCourse="0.0"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT69" flyOver="FALSE" magneticCourse="0.0"/>
+      </CommonRouteLegs>
+      <RunwayTransitions/>
+    </Arrival>
+    <Arrival name="ARRIV3">
+      <EnrouteTransitions>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT28"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT47" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT0E" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT38" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT61" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="26000.0F" altitude2="24000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT15" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="23000.0F" altitude2="19000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT25" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="15000.0F" altitude2="12000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT30" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="11000.0F" altitude2="10000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT03" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="8000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT31" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="6100.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT42" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="A" altitude1="6000.0F"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="VOR" fixRegion="LF" fixIdent="VOR02" altitudeDescriptor="B" altitude1="26000.0F" altitude2="24000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT25" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="15000.0F" altitude2="12000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT30" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="11000.0F" altitude2="10000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT03" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="8000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT31" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="6100.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT42" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="A" altitude1="6000.0F"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT43"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT11" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT09" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4B" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="26000.0F" altitude2="24000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1A" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="23000.0F" altitude2="19000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6A" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="14000.0F" altitude2="12000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT29" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="8700.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT04" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="8000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT27" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="6100.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT42" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="6000.0F"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4B" altitudeDescriptor="B" altitude1="26000.0F" altitude2="24000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1A" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="23000.0F" altitude2="19000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6A" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="14000.0F" altitude2="12000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT29" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="8700.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT04" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="8000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT27" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="6100.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT42" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="A" altitude1="6000.0F"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="VOR" fixRegion="LF" fixIdent="VOR09"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT3F" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6F" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5E" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4B" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="26000.0F" altitude2="24000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1A" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="23000.0F" altitude2="19000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6A" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="14000.0F" altitude2="12000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT29" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="8700.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT04" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="8000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT27" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="6100.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT42" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="A" altitude1="6000.0F"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6C"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT3E" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT63" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6B" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5E" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4B" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="26000.0F" altitude2="24000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1A" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="23000.0F" altitude2="19000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6A" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="14000.0F" altitude2="12000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT29" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="8700.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT04" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="8000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT27" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="6100.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT42" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="A" altitude1="6000.0F"/>
+        </EnrouteTransitionLegs>
+      </EnrouteTransitions>
+      <CommonRouteLegs>
+        <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT42" altitudeDescriptor="A" altitude1="6000.0F"/>
+        <Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT03" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="5000.0F"/>
+      </CommonRouteLegs>
+      <RunwayTransitions/>
+    </Arrival>
+    <Arrival name="ARRIV4">
+      <EnrouteTransitions>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="VOR" fixRegion="LF" fixIdent="VOR04" altitudeDescriptor="B" altitude1="26000.0F" altitude2="24000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT65" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="21000.0F" altitude2="19000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT64" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="-" altitude1="17000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT50" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="15000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT58" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="11000.0F"/>
+        </EnrouteTransitionLegs>
+      </EnrouteTransitions>
+      <CommonRouteLegs>
+        <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT58" altitudeDescriptor="+" altitude1="11000.0F"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4A" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="4000.0F"/>
+      </CommonRouteLegs>
+      <RunwayTransitions>
+        <RunwayTransitionLegs number="03" designator="NONE">
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4A" altitudeDescriptor="+" altitude1="4000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5B" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="2100.0F"/>
+        </RunwayTransitionLegs>
+      </RunwayTransitions>
+    </Arrival>
+    <Arrival name="ARRIV5">
+      <EnrouteTransitions>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="VOR" fixRegion="LF" fixIdent="VOR04"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1C" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5F" flyOver="FALSE" magneticCourse="0.0"/>
+        </EnrouteTransitionLegs>
+      </EnrouteTransitions>
+      <CommonRouteLegs>
+        <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5F"/>
+        <Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT01" flyOver="FALSE" magneticCourse="0.0"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5B" flyOver="FALSE" magneticCourse="0.0"/>
+      </CommonRouteLegs>
+      <RunwayTransitions/>
+    </Arrival>
+    <Arrival name="ARRIV6">
+      <EnrouteTransitions>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="VOR" fixRegion="LF" fixIdent="VOR02" altitudeDescriptor="B" altitude1="26000.0F" altitude2="24000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT06" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="19000.0F" altitude2="17000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT23" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="13000.0F" altitude2="12000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT68" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="10000.0F" altitude2="9000.0F"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4B" altitudeDescriptor="B" altitude1="26000.0F" altitude2="24000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1A" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="23000.0F" altitude2="19000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6A" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="13000.0F" altitude2="12000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT68" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="10000.0F" altitude2="9000.0F"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="VOR" fixRegion="LF" fixIdent="VOR09"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT3F" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6F" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5E" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4B" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="26000.0F" altitude2="24000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1A" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="23000.0F" altitude2="19000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6A" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="13000.0F" altitude2="12000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT68" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="10000.0F" altitude2="9000.0F"/>
+        </EnrouteTransitionLegs>
+        <EnrouteTransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6C"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT3E" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT63" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6B" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5E" flyOver="FALSE" magneticCourse="0.0"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT4B" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="26000.0F" altitude2="24000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT1A" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="23000.0F" altitude2="19000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6A" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="13000.0F" altitude2="12000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT68" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="10000.0F" altitude2="9000.0F"/>
+        </EnrouteTransitionLegs>
+      </EnrouteTransitions>
+      <CommonRouteLegs>
+        <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT68" altitudeDescriptor="B" altitude1="10000.0F" altitude2="9000.0F"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT2F" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="6400.0F"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT72" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="B" altitude1="8000.0F" altitude2="6000.0F"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT67" flyOver="TRUE" magneticCourse="0.0" altitudeDescriptor="A" altitude1="6000.0F"/>
+        <Leg type="FM" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT67" recommendedType="VOR" recommendedRegion="LF" recommendedIdent="VOR06" theta="250.70000000000002" rho="1.0N" magneticCourse="125.24359063653206"/>
+      </CommonRouteLegs>
+      <RunwayTransitions/>
+    </Arrival>
+    <Approach type="ILS" runway="03" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT02" altitude="2000.0F" heading="32.17835215228622" missedAltitude="5000.0F">
+      <ApproachLegs>
+        <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5B" recommendedType="LOCALIZER" recommendedRegion="LF" recommendedIdent="IL00" theta="274.3" rho="11.3N" altitudeDescriptor="I" altitude1="2000.0F" altitude2="2000.0F"/>
+        <Leg type="CF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT02" flyOver="FALSE" recommendedType="LOCALIZER" recommendedRegion="LF" recommendedIdent="IL00" theta="274.3" rho="7.300000000000001N" magneticCourse="307.2435906365321" distance="4.1000000000000005N" altitudeDescriptor="A" altitude1="2000.0F"/>
+        <Leg type="CF" fixType="RUNWAY" fixRegion="LF" fixIdent="RW03" flyOver="TRUE" recommendedType="LOCALIZER" recommendedRegion="LF" recommendedIdent="IL00" theta="274.3" rho="1.4000000000000001N" magneticCourse="307.2435906365321" distance="5.9N" altitudeDescriptor="A" altitude1="72.0F"/>
+      </ApproachLegs>
+      <MissedApproachLegs>
+        <Leg type="CA" magneticCourse="95.0" altitudeDescriptor="+" altitude1="5000.0F"/>
+        <Leg type="CF" fixType="VOR" fixRegion="LF" fixIdent="VOR08" flyOver="FALSE" recommendedType="VOR" recommendedRegion="LF" recommendedIdent="VOR08" theta="348.40000000000003" rho="1.0N" magneticCourse="332.2435906365321" distance="7.0N" altitudeDescriptor="+" altitude1="5000.0F"/>
+        <Leg type="CF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT0A" flyOver="FALSE" turnDirection="R" recommendedType="VOR" recommendedRegion="LF" recommendedIdent="VOR08" theta="270.3" rho="1.0N" magneticCourse="120.24359063653206" distance="23.0N" altitudeDescriptor="+" altitude1="5000.0F"/>
+        <Leg type="HM" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT0A" turnDirection="R" magneticCourse="14.121795318266024" time="1.0" altitudeDescriptor="+" altitude1="5000.0F"/>
+      </MissedApproachLegs>
+      <Transition transitionType="FULL" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT02" altitude="2000.0F">
+        <TransitionLegs>
+          <Leg type="PI" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT02" turnDirection="R" recommendedType="VOR" recommendedRegion="LF" recommendedIdent="VOR05" theta="244.10000000000002" rho="1.0N" magneticCourse="82.24359063653206" distance="10.0N" altitudeDescriptor="+" altitude1="2000.0F"/>
+          <Leg type="CF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5B" flyOver="FALSE" recommendedType="LOCALIZER" recommendedRegion="LF" recommendedIdent="IL00" theta="274.3" rho="1.0N" magneticCourse="307.2435906365321" distance="2.0N" altitudeDescriptor="+" altitude1="2000.0F"/>
+        </TransitionLegs>
+      </Transition>
+    </Approach>
+    <Approach type="ILS" runway="03" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT02" altitude="2000.0F" heading="32.17835215228622" missedAltitude="5000.0F">
+      <ApproachLegs>
+        <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5B" recommendedType="LOCALIZER" recommendedRegion="LF" recommendedIdent="IL00" theta="274.3" rho="11.3N" altitudeDescriptor="I" altitude1="2000.0F" altitude2="2000.0F"/>
+        <Leg type="CF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT02" flyOver="FALSE" recommendedType="LOCALIZER" recommendedRegion="LF" recommendedIdent="IL00" theta="274.3" rho="7.300000000000001N" magneticCourse="307.2435906365321" distance="4.1000000000000005N" altitudeDescriptor="A" altitude1="2000.0F"/>
+        <Leg type="CF" fixType="RUNWAY" fixRegion="LF" fixIdent="RW03" flyOver="TRUE" recommendedType="LOCALIZER" recommendedRegion="LF" recommendedIdent="IL00" theta="274.3" rho="1.4000000000000001N" magneticCourse="307.2435906365321" distance="5.9N" altitudeDescriptor="A" altitude1="72.0F"/>
+      </ApproachLegs>
+      <MissedApproachLegs>
+        <Leg type="CA" magneticCourse="95.0" altitudeDescriptor="+" altitude1="5000.0F"/>
+        <Leg type="CF" fixType="VOR" fixRegion="LF" fixIdent="VOR08" flyOver="TRUE" recommendedType="VOR" recommendedRegion="LF" recommendedIdent="VOR08" theta="348.40000000000003" rho="1.0N" magneticCourse="332.2435906365321" distance="7.0N" altitudeDescriptor="+" altitude1="5000.0F"/>
+        <Leg type="CF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT0A" flyOver="FALSE" turnDirection="R" recommendedType="VOR" recommendedRegion="LF" recommendedIdent="VOR08" theta="270.3" rho="1.0N" magneticCourse="120.24359063653206" distance="23.0N" altitudeDescriptor="+" altitude1="5000.0F"/>
+        <Leg type="HM" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT0A" turnDirection="R" magneticCourse="14.121795318266024" time="1.0" altitudeDescriptor="+" altitude1="5000.0F"/>
+      </MissedApproachLegs>
+      <Transition transitionType="FULL" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT02" altitude="2000.0F">
+        <TransitionLegs>
+          <Leg type="PI" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT02" turnDirection="R" recommendedType="VOR" recommendedRegion="LF" recommendedIdent="VOR05" theta="244.10000000000002" rho="1.0N" magneticCourse="82.24359063653206" distance="10.0N" altitudeDescriptor="+" altitude1="2000.0F"/>
+          <Leg type="CF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5B" flyOver="FALSE" recommendedType="LOCALIZER" recommendedRegion="LF" recommendedIdent="IL00" theta="274.3" rho="1.0N" magneticCourse="307.2435906365321" distance="2.0N" altitudeDescriptor="+" altitude1="2000.0F"/>
+        </TransitionLegs>
+      </Transition>
+    </Approach>
+    <Approach type="LOCALIZER" runway="21" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT04" altitude="2000.0F" heading="212.1783521522862" missedAltitude="2500.0F">
+      <ApproachLegs>
+        <Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT00" recommendedType="LOCALIZER" recommendedRegion="LF" recommendedIdent="IL01" theta="106.10000000000001" rho="8.700000000000001N" altitudeDescriptor="+" altitude1="2700.0F"/>
+        <Leg type="CF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT04" flyOver="FALSE" recommendedType="LOCALIZER" recommendedRegion="LF" recommendedIdent="IL01" theta="106.10000000000001" rho="6.5N" magneticCourse="127.24359063653206" distance="2.2N" altitudeDescriptor="+" altitude1="2000.0F"/>
+        <Leg type="CF" fixType="RUNWAY" fixRegion="LF" fixIdent="RW21" flyOver="TRUE" recommendedType="LOCALIZER" recommendedRegion="LF" recommendedIdent="IL01" theta="106.10000000000001" rho="1.3N" magneticCourse="127.24359063653206" distance="5.2N" altitudeDescriptor="A" altitude1="80.0F"/>
+      </ApproachLegs>
+      <MissedApproachLegs>
+        <Leg type="CA" magneticCourse="275.0" altitudeDescriptor="+" altitude1="417.0F"/>
+        <Leg type="CF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT0F" flyOver="FALSE" recommendedType="VOR" recommendedRegion="LF" recommendedIdent="VOR05" theta="258.2" rho="1.0N" magneticCourse="107.24359063653206" distance="10.0N" altitudeDescriptor="+" altitude1="2500.0F"/>
+        <Leg type="HM" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT0F" turnDirection="R" recommendedType="VOR" recommendedRegion="LF" recommendedIdent="VOR05" theta="258.2" rho="12.3N" magneticCourse="287.2435906365321" time="1.0" altitudeDescriptor="+" altitude1="2500.0F"/>
+      </MissedApproachLegs>
+      <Transition transitionType="FULL" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT03" altitude="5000.0F">
+        <TransitionLegs>
+          <Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT03" altitudeDescriptor="+" altitude1="5000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6E" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="4000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT51" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="3600.0F"/>
+          <Leg type="CF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT00" flyOver="FALSE" recommendedType="LOCALIZER" recommendedRegion="LF" recommendedIdent="IL01" theta="106.10000000000001" rho="1.0N" magneticCourse="127.24359063653206" distance="3.5N" altitudeDescriptor="+" altitude1="2700.0F"/>
+        </TransitionLegs>
+      </Transition>
+    </Approach>
+    <Approach type="RNAV" runway="03" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT02" altitude="2000.0F" heading="32.17835215228622" missedAltitude="3000.0F">
+      <ApproachLegs>
+        <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5B" altitudeDescriptor="+" altitude1="2100.0F"/>
+        <Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT02" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="2000.0F"/>
+        <Leg type="TF" fixType="RUNWAY" fixRegion="LF" fixIdent="RW03" flyOver="TRUE" magneticCourse="0.0" altitudeDescriptor="A" altitude1="71.0F"/>
+      </ApproachLegs>
+      <MissedApproachLegs>
+        <Leg type="CA" magneticCourse="95.0" altitudeDescriptor="+" altitude1="2000.0F"/>
+        <Leg type="DF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT0A" flyOver="TRUE" turnDirection="R" altitudeDescriptor="+" altitude1="3000.0F"/>
+        <Leg type="HM" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT0A" turnDirection="R" magneticCourse="291.12179531826604" distance="4.0N" altitudeDescriptor="+" altitude1="3000.0F"/>
+      </MissedApproachLegs>
+    </Approach>
+    <Approach type="RNAV" runway="21" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT04" altitude="2000.0F" heading="212.1783521522862" missedAltitude="2500.0F">
+      <ApproachLegs>
+        <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6E" altitudeDescriptor="+" altitude1="4000.0F"/>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT51" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="3600.0F"/>
+        <Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT00" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="2700.0F"/>
+        <Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT04" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="2000.0F"/>
+        <Leg type="TF" fixType="RUNWAY" fixRegion="LF" fixIdent="RW21" flyOver="TRUE" magneticCourse="0.0" altitudeDescriptor="A" altitude1="80.0F"/>
+      </ApproachLegs>
+      <MissedApproachLegs>
+        <Leg type="CA" magneticCourse="275.0" altitudeDescriptor="+" altitude1="417.0F"/>
+        <Leg type="DF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5B" flyOver="TRUE" altitudeDescriptor="+" altitude1="2500.0F"/>
+        <Leg type="HM" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5B" turnDirection="R" magneticCourse="21.121795318266024" distance="4.0N" altitudeDescriptor="+" altitude1="2500.0F"/>
+      </MissedApproachLegs>
+      <Transition transitionType="FULL" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT03" altitude="5000.0F">
+        <TransitionLegs>
+          <Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT03" altitudeDescriptor="+" altitude1="5000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6E" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="4000.0F"/>
+        </TransitionLegs>
+      </Transition>
+    </Approach>
+    <Approach type="RNAV" runway="21" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT04" altitude="2000.0F" heading="212.1783521522862" missedAltitude="2500.0F">
+      <ApproachLegs>
+        <Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT00" altitudeDescriptor="+" altitude1="2700.0F"/>
+        <Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT04" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="2000.0F"/>
+        <Leg type="TF" fixType="RUNWAY" fixRegion="LF" fixIdent="RW21" flyOver="TRUE" magneticCourse="0.0" altitudeDescriptor="A" altitude1="80.0F"/>
+      </ApproachLegs>
+      <MissedApproachLegs>
+        <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5B" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="2500.0F"/>
+        <Leg type="HM" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5B" turnDirection="R" magneticCourse="21.121795318266024" distance="5.0N" altitudeDescriptor="+" altitude1="2500.0F"/>
+      </MissedApproachLegs>
+      <Transition transitionType="FULL" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT37" altitude="6000.0F">
+        <TransitionLegs>
+          <Leg type="IF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT37" altitudeDescriptor="A" altitude1="6000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT02" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="5200.0F"/>
+          <Leg type="RF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT0D" flyOver="FALSE" turnDirection="R" magneticCourse="0.0" distance="1.5N" altitudeDescriptor="+" altitude1="4800.0F"/>
+          <Leg type="RF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT17" flyOver="FALSE" turnDirection="R" magneticCourse="0.0" distance="3.8000000000000003N" altitudeDescriptor="+" altitude1="3700.0F"/>
+          <Leg type="RF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5C" flyOver="FALSE" turnDirection="R" magneticCourse="0.0" distance="1.6N" altitudeDescriptor="+" altitude1="3200.0F"/>
+          <Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT00" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="2700.0F"/>
+        </TransitionLegs>
+      </Transition>
+      <Transition transitionType="FULL" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT03" altitude="5000.0F">
+        <TransitionLegs>
+          <Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT03" altitudeDescriptor="+" altitude1="5000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT6E" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="4000.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT51" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="3600.0F"/>
+          <Leg type="TF" fixType="WAYPOINT" fixRegion="LF" fixIdent="WPT5C" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="3200.0F"/>
+          <Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="LF" fixIdent="TWT00" flyOver="FALSE" magneticCourse="0.0" altitudeDescriptor="+" altitude1="2700.0F"/>
+        </TransitionLegs>
+      </Transition>
+    </Approach>
+  </Airport> -->
+  <!-- <Waypoint lon="-3.195058592595314" lat="40.51522864047557" magvar="0.0" waypointType="NAMED" waypointRegion="LF" waypointIdent="WPT00"/> 
+  <Waypoint lon="-0.4780525248375984" lat="44.62536435650067" magvar="0.0" waypointType="RNAV" waypointRegion="LF" waypointIdent="WPT01"/>-->
+  
+  <Vor lat="52.133202" lon="6.763880" alt="137.0F" type="HIGH" frequency="116.8" magvar="-2.2" range="80N" region="EH" ident="RKN" name="REKKEN" nav="TRUE" dmeOnly="FALSE" dme="TRUE">
+	<Dme lat="52.133202" lon="6.763880" alt="137.0F"  range="80N" />
+  </Vor>
+  
+  <Vor lat="52.274444" lon="6.891667" alt="114.0F" type="HIGH" frequency="110.7" magvar="-2.2" range="80N" region="EH" ident="TWN" name="TWENTHE" nav="FALSE" dmeOnly="TRUE" dme="TRUE">
+	<Dme lat="52.274444" lon="6.891667" alt="114.0F" range="80N" />
+  </Vor>
+  
+  <Ndb lat="52.267899" lon="6.876160" alt="98.0F" type="MH" frequency="335.5" magvar="-2.2" range="25N" region="EH" ident="TWN" name="TWENTHE" />
+  
+  <Ndb lat="52.267898" lon="6.876161" alt="98.0F" type="MH" frequency="336.0" magvar="-2.2" range="25N" region="NL" ident="TWN" name="TWENTHE NDB" />
+  
+</FSData>

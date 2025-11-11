@@ -1,0 +1,13 @@
+<CommandsInputs>
+	<File Path="C:\papaPhi\Scenery\TwenteNavData\PackageSources\data\SimpleNavData.xml" Failure="0">
+		<Package Name="papaphi-twentenavdata" Failure="0">
+			<AssetGroup Name="radionavaids"/>
+		</Package>
+	</File>
+	<File Path="C:\papaPhi\Scenery\TwenteNavData\PackageDefinitions\papaphi-twentenavdata\ContentInfo\Thumbnail.jpg" Failure="0">
+		<Package Name="papaphi-twentenavdata" Failure="0">
+			<AssetGroup Name="ContentInfo"/>
+		</Package>
+	</File>
+</CommandsInputs>
+

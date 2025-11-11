@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetPackage Version="0.2.0">
+	<ItemSettings>
+		<ContentType>SCENERY</ContentType>
+		<Title>Twente Radio Navaids</Title>
+		<Manufacturer/>
+		<Creator>papaPhi</Creator>
+	</ItemSettings>
+	<Flags>
+		<VisibleInStore>false</VisibleInStore>
+		<CanBeReferenced>false</CanBeReferenced>
+	</Flags>
+	<AssetGroups>
+		<AssetGroup Name="ContentInfo">
+			<Type>Copy</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageDefinitions\papaphi-twentenavdata\ContentInfo\</AssetDir>
+			<OutputDir>ContentInfo\papaphi-twentenavdata\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="radionavaids">
+			<Type>BGL</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\data\</AssetDir>
+			<OutputDir>scenery\papaphi-twente-navaids\</OutputDir>
+		</AssetGroup>
+	</AssetGroups>
+</AssetPackage>
+
